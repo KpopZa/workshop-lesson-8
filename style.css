@@ -17,7 +17,7 @@ body {
 .muted { color: #6b7280; }
 
 .site-header {
-  background: #111827;
+  background: #267355;
   color: #fff;
   padding: 16px 0;
 }
@@ -55,10 +55,15 @@ body {
   border-radius: 12px;
   padding: 22px;
   margin: 22px 0;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #60c69f;
 }
 
-.hero-title { margin: 0 0 6px; }
+.hero-title {
+  margin: 0 0 6px;
+  color: #267355;
+  font-size: 1.6rem;
+}
+
 .hero-subtitle { margin: 0 0 16px; }
 
 .hero-actions {
@@ -71,7 +76,7 @@ body {
   display: inline-block;
   padding: 10px 14px;
   border-radius: 10px;
-  background: #2563eb;
+  background: #267355;
   color: #fff;
   font-weight: 600;
   text-decoration: none;
@@ -79,8 +84,8 @@ body {
 
 .btn-outline {
   background: transparent;
-  color: #2563eb;
-  border: 2px solid #2563eb;
+  color: #267355;
+  border: 2px solid #267355;
 }
 
 .grid {
@@ -94,16 +99,23 @@ body {
   background: #fff;
   border-radius: 12px;
   padding: 18px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #60c69f;
 }
 
 .card h3 { margin: 0 0 8px; }
+
+.wrap-contact-notice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
+}
 
 .contact {
   background: #fff;
   border-radius: 12px;
   padding: 18px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #60c69f;
 }
 
 .list { margin: 0; padding-left: 18px; }
@@ -113,14 +125,14 @@ body {
   border: 1px solid #fed7aa;
   border-radius: 12px;
   padding: 16px;
-  margin: 18px 0;
+  /* margin: 18px 0; */
 }
 
 .notice-text { margin: 0; }
 
 .site-footer {
   margin-top: 28px;
-  background: #0b1220;
+  background: #267355;
   color: #fff;
   padding: 16px 0;
 }
